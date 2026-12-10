@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deljdl.github.io/jardel.jacomini/sitemap.xml
